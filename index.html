@@ -7,80 +7,109 @@
 <meta name="claude:search" content="A guest guide for the Puerto Vallarta Pilates Retreat, May 13 to 16, 2027. Shows the day-by-day schedule from Thursday to Sunday, what is included, what to pack for the Friday excursion, how to send requests, and a link to the feedback survey. No login. Tropical look with hibiscus pink and leaf green.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
-/* Layout: phone-width column, green header band with hibiscus, tab bar at the bottom. No login, all content is in the page. */
+/* Layout: phone column. Green header band with crown, hibiscus and twinkling sparkles, gold scalloped edge, rounded blush cards, pink accents, tab bar below. */
 :root{
-  --bg:#FBF6EE; --surface:#FFFDF9; --fg:#24392B; --muted:#6A7566; --line:#E6DCCB;
-  --brand:#2F5D3A; --brand-ink:#FFFFFF; --accent:#D6457F; --accent-soft:#FCE6EE; --accent-ink:#5E1634;
-  --band:#2F5D3A; --band-ink:#FBF6EE; --gold:#C9A24A; --chip:#EDF0E2;
+  --bg:#FCF4EE; --surface:#FFFBF8; --fg:#2A3A2E; --muted:#6F7568; --line:#EFDCD2;
+  --brand:#2F5D3A; --brand-ink:#FFFFFF; --accent:#C93A75; --on-accent:#FFFFFF; --accent-soft:#FDE6EF; --accent-ink:#5E1634;
+  --band:#2F5D3A; --band-ink:#FCF4EE; --gold:#C9A24A; --chip:#F3EBDD; --glow:rgba(201,58,117,.08); --shadow:rgba(201,58,117,.32);
   --f-display:'Playfair Display',Georgia,serif; --f-script:'Dancing Script',cursive; --f-body:'DM Sans',system-ui,sans-serif;
+  --star:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z'/%3E%3C/svg%3E");
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#14201A; --surface:#1B2B22; --fg:#F0EADF; --muted:#A4B09C; --line:#2E4237;
-  --brand:#8DBF7A; --brand-ink:#11200F; --accent:#F07AA8; --accent-soft:#3D1C2B; --accent-ink:#FBD3E2;
-  --band:#1F3A2B; --band-ink:#FBF6EE; --gold:#D9B866; --chip:#243629; color-scheme:dark}}
+  --bg:#15201A; --surface:#1D2C23; --fg:#F2EBE0; --muted:#A8B3A0; --line:#32463A;
+  --brand:#8DBF7A; --brand-ink:#11200F; --accent:#F07AA8; --on-accent:#2A0E1A; --accent-soft:#3F1D2D; --accent-ink:#FBD3E2;
+  --band:#1F3A2B; --band-ink:#FCF4EE; --gold:#E0BE6A; --chip:#26382C; --glow:rgba(240,122,168,.09); --shadow:rgba(0,0,0,.5); color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#14201A; --surface:#1B2B22; --fg:#F0EADF; --muted:#A4B09C; --line:#2E4237;
-  --brand:#8DBF7A; --brand-ink:#11200F; --accent:#F07AA8; --accent-soft:#3D1C2B; --accent-ink:#FBD3E2;
-  --band:#1F3A2B; --band-ink:#FBF6EE; --gold:#D9B866; --chip:#243629; color-scheme:dark}
+  --bg:#15201A; --surface:#1D2C23; --fg:#F2EBE0; --muted:#A8B3A0; --line:#32463A;
+  --brand:#8DBF7A; --brand-ink:#11200F; --accent:#F07AA8; --on-accent:#2A0E1A; --accent-soft:#3F1D2D; --accent-ink:#FBD3E2;
+  --band:#1F3A2B; --band-ink:#FCF4EE; --gold:#E0BE6A; --chip:#26382C; --glow:rgba(240,122,168,.09); --shadow:rgba(0,0,0,.5); color-scheme:dark}
 *{box-sizing:border-box}
-body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:15px;line-height:1.45;padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+body{background-color:var(--bg);background-image:radial-gradient(circle at 92% 4%,var(--glow),transparent 38%),radial-gradient(circle at 2% 55%,var(--glow),transparent 34%);color:var(--fg);font-family:var(--f-body);font-size:15px;line-height:1.45;padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
 .wrap{max-width:520px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 h1,h2,h3{font-family:var(--f-display);margin:0;font-weight:600;text-wrap:balance}
-.band{background:var(--band);color:var(--band-ink);border-bottom:3px solid var(--gold);margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 22px);padding-bottom:22px;position:relative;overflow:hidden}
+.star,.card h2::after,.checks li::before,.next::after,.spk{-webkit-mask:var(--star) center/contain no-repeat;mask:var(--star) center/contain no-repeat}
+.band{background:var(--band);color:var(--band-ink);margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 20px);padding-bottom:20px;position:relative;overflow:hidden}
 .band .wrap{position:relative}
-.band small{letter-spacing:.08em;text-transform:uppercase;font-size:11px;opacity:.8}
-.band h1{font-size:30px;margin-top:4px;font-style:italic;padding-right:56px}
-.band p{margin:4px 0 0;opacity:.9;font-size:14px}
-.script{font-family:var(--f-script);font-size:21px;color:var(--gold);margin-top:2px}
-.band svg{position:absolute;right:-14px;top:-18px;width:130px}
-main{padding-top:16px;display:flex;flex-direction:column;gap:16px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px}
-.card h2{font-size:18px;margin-bottom:8px}
-.next{background:var(--accent-soft);border-color:var(--accent);color:var(--accent-ink)}
-.next .lbl{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
-.next .big{font-family:var(--f-display);font-style:italic;font-size:22px;margin:2px 0}
+.brandrow{display:flex;align-items:center;gap:10px}
+.crown{width:34px;height:23px;flex:none}
+.band small{letter-spacing:.1em;text-transform:uppercase;font-size:11px;opacity:.85}
+.band h1{font-size:31px;line-height:1.15;margin-top:8px;font-style:italic;padding-right:60px}
+.band p{margin:6px 0 0;opacity:.92;font-size:14px}
+.script{font-family:var(--f-script);font-size:25px;line-height:1.1;color:var(--gold);margin-top:6px}
+.hib{position:absolute;right:-14px;top:-18px;width:130px}
+.sp{position:absolute;width:14px;height:14px;fill:var(--gold)}
+.s1{left:58%;top:16px}.s2{right:30px;top:78px;width:10px;height:10px}.s3{right:84px;bottom:12px;width:17px;height:17px}.s4{left:44%;bottom:10px;width:9px;height:9px}.s5{right:16px;bottom:30px;width:12px;height:12px}
+.scallop{height:12px;margin-top:-1px;background:radial-gradient(circle at 10px 0,var(--band) 9px,var(--gold) 9.5px,var(--gold) 10px,transparent 10.5px) 0 0/20px 12px repeat-x}
+main{padding-top:18px;display:flex;flex-direction:column;gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:16px;box-shadow:0 8px 18px -14px var(--shadow)}
+.card h2{font-size:19px;margin-bottom:8px}
+.card h2::after{content:"";display:inline-block;width:.62em;height:.62em;margin-left:.45em;background:var(--gold);vertical-align:.12em}
+.next{background:linear-gradient(135deg,var(--accent-soft),var(--surface) 130%);border-color:var(--accent);color:var(--accent-ink);position:relative;overflow:hidden}
+.next::after{content:"";position:absolute;right:16px;top:14px;width:24px;height:24px;background:var(--gold)}
+.next .lbl{font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700}
+.next .big{font-family:var(--f-display);font-style:italic;font-size:23px;margin:2px 0;padding-right:30px}
 .muted{color:var(--muted)}
-.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px}
-.chip{border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:99px;padding:8px 14px;font:inherit;font-size:14px;white-space:nowrap;cursor:pointer}
-.chip.on{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
-.dayhead{font-family:var(--f-display);font-size:20px;margin:2px 0 0}
-.dayhead small{display:block;font-family:var(--f-script);font-size:20px;color:var(--accent);font-weight:600}
+.days{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 4px}
+.chip{border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:99px;padding:8px 15px;font:inherit;font-size:14px;white-space:nowrap;cursor:pointer}
+.chip.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent);font-weight:600}
+.dayhead{font-family:var(--f-display);font-size:22px;margin:4px 0 0}
+.dayhead small{display:block;font-family:var(--f-script);font-size:23px;line-height:1.2;color:var(--accent);font-weight:600}
+.dayhead small::after{content:"";display:block;height:2px;width:120px;margin-top:6px;border-radius:2px;background:linear-gradient(90deg,var(--gold),transparent)}
 ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
-.item{display:grid;grid-template-columns:74px minmax(0,1fr);gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px}
-.when{font-family:var(--f-display);font-weight:600;font-size:15px;font-variant-numeric:tabular-nums}
-.when.soft{font-family:var(--f-body);font-weight:600;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-top:2px}
+.item{display:grid;grid-template-columns:74px minmax(0,1fr);gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:13px}
+.when{font-family:var(--f-display);font-weight:600;font-size:15px;font-variant-numeric:tabular-nums;color:var(--accent)}
+.when.soft{font-family:var(--f-body);font-weight:600;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);padding-top:2px}
 .t{font-weight:600}
 .sub{color:var(--muted);font-size:13.5px}
-.pill{display:inline-block;border-radius:99px;font-size:12px;padding:1px 9px;margin-top:6px;font-weight:600;background:var(--accent-soft);color:var(--accent-ink)}
-.checks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.pill{display:inline-block;border-radius:99px;font-size:12px;padding:2px 10px;margin-top:6px;font-weight:600;background:var(--accent-soft);color:var(--accent-ink)}
+.checks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
 .checks li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px;align-items:start}
-.checks li::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--brand);margin-top:6px;margin-left:4px}
-.btn{font:inherit;font-weight:600;background:var(--brand);color:var(--brand-ink);border:0;border-radius:10px;padding:10px 16px;cursor:pointer;text-decoration:none;display:inline-block}
-.btn.ghost{background:transparent;color:var(--brand);border:1px solid var(--brand)}
+.checks li::before{content:"";width:15px;height:15px;background:var(--accent);margin-top:4px;margin-left:2px}
+.btn{font:inherit;font-weight:600;background:var(--accent);color:var(--on-accent);border:0;border-radius:99px;padding:11px 20px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
 .mail{font-weight:600;user-select:all;overflow-wrap:anywhere;margin:6px 0 10px}
-button:focus-visible,a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
-nav.tabs{position:fixed;left:0;right:0;bottom:0;background:var(--surface);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px);z-index:5}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;background:var(--surface);border-top:2px solid var(--gold);padding-bottom:env(safe-area-inset-bottom,0px);z-index:5}
 nav.tabs .wrap{display:flex;gap:2px;padding-top:6px;padding-bottom:6px}
-nav.tabs button{flex:1;background:none;border:0;color:var(--muted);font:inherit;font-size:12.5px;padding:8px 2px;border-radius:10px;cursor:pointer}
-nav.tabs button.on{color:var(--brand);background:var(--chip);font-weight:700}
-#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(88px + env(safe-area-inset-bottom,0px));background:var(--fg);color:var(--bg);padding:9px 16px;border-radius:99px;font-size:14px;z-index:20;max-width:90vw}
+nav.tabs button{flex:1;background:none;border:0;color:var(--muted);font:inherit;font-size:12.5px;line-height:1.15;padding:9px 2px;border-radius:99px;cursor:pointer}
+nav.tabs button.on{color:var(--accent-ink);background:var(--accent-soft);font-weight:700}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(92px + env(safe-area-inset-bottom,0px));background:var(--fg);color:var(--bg);padding:9px 16px;border-radius:99px;font-size:14px;z-index:20;max-width:90vw}
 .note{font-size:13px;color:var(--muted);font-style:italic}
-@media (prefers-reduced-motion:no-preference){.card,.item{animation:in .25s ease-out}@keyframes in{from{opacity:.4;transform:translateY(4px)}}}
+.pk{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start;padding:10px 0;border-top:1px solid var(--line);cursor:pointer}
+.pk input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--accent)}
+.pk input:checked+span{color:var(--muted);text-decoration:line-through}
+.prog{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.bar{height:10px;border-radius:99px;background:var(--chip);overflow:hidden;margin-top:10px}
+.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--accent),var(--gold));width:0;transition:width .3s}
+.seat{margin:0 0 10px}
+.seat b{color:var(--accent)}
+.addr{color:var(--muted);font-size:13.5px}
+.spk{position:fixed;pointer-events:none;z-index:40}
+@media (prefers-reduced-motion:no-preference){
+  .card,.item{animation:in .3s ease-out}
+  @keyframes in{from{opacity:.4;transform:translateY(5px)}}
+  .sp,.next::after{animation:tw 3.2s ease-in-out infinite}
+  .s2{animation-delay:.7s}.s3{animation-delay:1.4s}.s4{animation-delay:2s}.s5{animation-delay:.3s}
+  @keyframes tw{0%,100%{opacity:.35;transform:scale(.7) rotate(0)}50%{opacity:1;transform:scale(1.15) rotate(25deg)}}
+}
 body{margin:0}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Dancing+Script:wght@600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap">
 
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="spk" viewBox="0 0 24 24"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></symbol></svg>
 <header class="band">
-  <svg viewBox="0 0 200 200" aria-hidden="true"><g fill="#7FB05B"><path d="M30 196 C20 130 66 88 122 110 C104 150 80 182 30 196Z"/><path d="M200 168 C172 128 138 126 108 146 C138 178 172 182 200 168Z"/></g><g transform="translate(128 78)"><g fill="#E8559A"><ellipse cx="0" cy="-32" rx="19" ry="32"/><ellipse cx="0" cy="-32" rx="19" ry="32" transform="rotate(72)"/><ellipse cx="0" cy="-32" rx="19" ry="32" transform="rotate(144)"/><ellipse cx="0" cy="-32" rx="19" ry="32" transform="rotate(216)"/><ellipse cx="0" cy="-32" rx="19" ry="32" transform="rotate(288)"/></g><circle r="9" fill="#F7C948"/></g></svg>
+  <svg class="hib" viewBox="0 0 200 200" aria-hidden="true"><g fill="#7FB05B"><path d="M30 196 C20 130 66 88 122 110 C104 150 80 182 30 196Z"/><path d="M200 168 C172 128 138 126 108 146 C138 178 172 182 200 168Z"/></g><g transform="translate(128 78)"><g fill="#E8559A"><ellipse cx="0" cy="-32" rx="19" ry="32"/><ellipse cx="0" cy="-32" rx="19" ry="32" transform="rotate(72)"/><ellipse cx="0" cy="-32" rx="19" ry="32" transform="rotate(144)"/><ellipse cx="0" cy="-32" rx="19" ry="32" transform="rotate(216)"/><ellipse cx="0" cy="-32" rx="19" ry="32" transform="rotate(288)"/></g><circle r="9" fill="#F7C948"/></g></svg>
+  <svg class="sp s1" aria-hidden="true"><use href="#spk"/></svg><svg class="sp s2" aria-hidden="true"><use href="#spk"/></svg><svg class="sp s3" aria-hidden="true"><use href="#spk"/></svg><svg class="sp s4" aria-hidden="true"><use href="#spk"/></svg><svg class="sp s5" aria-hidden="true"><use href="#spk"/></svg>
   <div class="wrap">
-    <small>Natalie Nadine Wellness</small>
+    <div class="brandrow"><svg class="crown" viewBox="0 0 48 32" aria-hidden="true"><path d="M4 26L7 9l11 9 6-14 6 14 11-9 3 17z" fill="#E0BE6A"/><rect x="4" y="27.5" width="40" height="4" rx="2" fill="#E0BE6A"/><circle cx="7" cy="8" r="2.6" fill="#E0BE6A"/><circle cx="24" cy="3.5" r="2.6" fill="#E0BE6A"/><circle cx="41" cy="8" r="2.6" fill="#E0BE6A"/></svg><small>Natalie Nadine Wellness</small></div>
     <h1>Puerto Vallarta 2027 Retreat</h1>
     <p>Puerto Vallarta, Mexico · May 13 to 16, 2027</p>
     <div class="script">Natalie's Pilates Princess Retreat</div>
   </div>
 </header>
+<div class="scallop" aria-hidden="true"></div>
 <div class="wrap"><main id="main"></main></div>
 <nav class="tabs"><div class="wrap" id="tabs"></div></nav>
 <div id="toast" hidden></div>
@@ -92,16 +121,16 @@ const START=new Date(2027,4,13);
 /* Times appear only where Natalie has set one. Other items show the part of the day. */
 const DAYS=[
  {name:'Thursday',date:'May 13',theme:'Welcome and connect',items:[
-  ['Afternoon','Check-in and room assignments'],
-  ['Afternoon','Sip & Stretch','Gentle travel recovery stretch with wine'],
+  ['3:30 PM','Check-in and room assignments'],
+  ['4:30 PM','Sip & Stretch','Gentle travel recovery stretch with wine'],
   ['Afternoon','Pilates Princess scavenger hunt'],
-  ['Evening','Welcome dinner at the villa'],
+  ['6:00 PM','Welcome dinner at the villa'],
   ['Evening','Journaling and intention setting']]},
  {name:'Friday',date:'May 14',theme:'Butterflies and wellness',items:[
   ['8:00 AM','Morning Pilates'],
   ['Morning','Breakfast at the villa'],
-  ['10:00 AM','Depart for the butterfly sanctuary','Butterfly sanctuary visit, tequila tasting and beach time'],
-  ['2:00 PM','Return to the villa'],
+  ['10:00 AM','Depart for the butterfly sanctuary','Butterfly sanctuary visit, tequila tasting and beach time. See the Packing tab for what to bring.'],
+  ['3:00 PM','Return to the villa'],
   ['Afternoon','Free time','Optional Reiki sessions available as add-ons'],
   ['Evening','Floating meditation'],
   ['Evening','Dinner at the villa']]},
@@ -118,7 +147,6 @@ const DAYS=[
   ['Late morning','Pack up and check out'],
   ['Midday','Departures and airport transportation']]}];
 const INCLUDED=['Villa accommodations','1 included group excursion','Daily retreat activities and wellness classes','Light breakfast bites','Most meals (only 2 meals are not included)','Transportation from the Puerto Vallarta airport to the villa and back'];
-const BRING=['Swimsuit (wear under clothes if convenient)','Towel','Sunscreen','Sunglasses and hat','Comfortable walking shoes','Beach sandals','Some spending money for extras'];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let tab='schedule',day=0;
@@ -135,12 +163,45 @@ function vSchedule(){
   <ul class="list">${d.items.map(it=>`<li class="item"><div class="when ${/\d/.test(it[0])?'':'soft'}">${esc(it[0])}</div><div><div class="t">${esc(it[1])}</div>${it[2]?`<div class="sub">${esc(it[2])}</div>`:''}${/Reiki/.test(it[2]||'')?'<span class="pill">Optional add-on</span>':''}</div></li>`).join('')}</ul>
   <p class="note">Exact times for each activity will be shared as the retreat gets closer. Natalie will let you know if anything changes.</p>`}
 function vInfo(){return `<div class="card"><h2>Your retreat includes</h2><ul class="checks">${INCLUDED.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
-  <div class="card"><h2>For Friday's excursion, bring</h2><ul class="checks">${BRING.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
-  <div class="card"><h2>Optional add-ons</h2><div>Private Reiki sessions are available at an additional cost. Free time is also yours for the pool, crafts and games.</div></div>`}
+  <div class="card"><h2>Optional add-ons</h2><div>Private Reiki sessions are available at an additional cost. Free time is also yours for the pool, crafts and games.</div></div>`+vAsk()}
 function vAsk(){return `<div class="card"><h2>Need something?</h2><p style="margin:0 0 6px">Email Natalie with any of these before or during the retreat:</p><ul class="checks"><li>Dietary needs or allergies</li><li>Room cleaning, extra towels, sheets or pillows</li><li>Items you could not travel with, like bug spray or sunscreen</li><li>Private Reiki sessions or a time you would prefer for an activity</li></ul>
   <div class="mail" id="mail">${EMAIL}</div><button class="btn" data-copy="1">Copy email address</button></div>`}
+function vTravel(){return `<div class="card"><h2>Travel insurance</h2>
+  <p class="seat">I recommend that every guest get travel insurance. Plans change, and it's good peace of mind when you're traveling abroad.</p>
+  <p class="seat" style="margin-bottom:6px">When you compare policies, look at:</p>
+  <ul class="checks"><li>Trip cancellation and interruption</li><li>Flight delays and missed connections</li><li>Lost or delayed luggage</li><li>Medical care and emergency evacuation while in Mexico</li></ul>
+  <p class="note" style="margin:10px 0 0">Some options have a time limit after your first trip payment, so it's worth looking early. Natalie can't recommend a specific policy, so read the details before you buy.</p></div>
+  <div class="card"><h2>Flying into Puerto Vallarta</h2><p class="seat"><b>A little seating tip!</b></p>
+  <p class="seat"><b>Flight to Puerto Vallarta:</b> Try to select seats A or B if you're flying from the U.S. West Coast. You'll have a chance to take in some gorgeous jungle and mountain views as you approach and land!</p>
+  <p class="seat"><b>Flight home:</b> I recommend seats E or F on an afternoon flight. This can help you avoid the harsh afternoon sunshine coming through the west-facing side of the plane.</p>
+  <p class="seat">It's a little detail, but those first views of the jungle are such a beautiful way to kick off your adventure!</p>
+  <p class="note" style="margin:0">Seat-side recommendations depend on the aircraft configuration and flight direction, so double-check your seat map.</p></div>
+  <div class="card"><h2>Traveling from Southern California?</h2>
+  <p style="margin:0 0 8px">The Ventura County Airporter Shuttle offers pickup and drop-off at Oxnard Airport and Ventura Harbor, with service to and from LAX.</p>
+  <div class="t">Why I recommend it</div>
+  <p style="margin:2px 0 10px">It's a great option if you don't want to drive to LAX, pay for airport parking, or arrange your own ride.</p>
+  <ul class="checks">
+   <li><span><b>Ventura pickup:</b> Four Points by Sheraton at Ventura Harbor<div class="addr">1050 Schooner Dr, Ventura, CA 93001. Paid parking available.</div></span></li>
+   <li><span><b>Oxnard pickup:</b> Oxnard Airport<div class="addr">2889 W 5th St, Oxnard, CA 93030</div></span></li>
+   <li>Tickets are $55 and you can pay by card online.</li>
+   <li>Advance booking is recommended to guarantee a seat.</li>
+   <li>Check the current schedule and luggage allowance before booking.</li></ul>
+  <p style="margin:12px 0 0"><a class="btn" href="https://www.venturashuttle.com" target="_blank" rel="noopener">Book or view schedules</a></p>
+  <p class="note" style="margin:8px 0 0">Ventura County Airporter Shuttle at venturashuttle.com</p></div>`}
+const PACK=[
+ ['Travel and retreat basics',['Passport','Pilates and workout clothes','Grip socks','Swimsuit (wear under clothes on Friday if convenient)','Swimsuit cover-up','Towel for the Friday excursion','Comfortable walking shoes','Beach sandals','A light layer for evenings','Phone charger','Some spending money for extras']],
+ ['Sun and personal care',['Sunglasses','Sun hat or baseball cap','Sunscreen','Aloe vera or after-sun lotion','Insect repellent','Personal skincare products','Makeup and makeup remover','Hairbrush and hair products','Deodorant and toiletries']],
+ ['Jungle adventure essentials',['Reusable water bottle','Small backpack or day bag','Waterproof phone pouch','Camera','Hair ties and clips','Electrolyte packets','Personal medications','Motion sickness remedies (if needed)','Small first-aid kit']],
+ ['Nice-to-have extras',['Book or Kindle','Travel snacks','Extra tote bag for shopping']]];
+let PS={};try{PS=JSON.parse(localStorage.getItem('pv-pack')||'{}')||{}}catch(e){PS={}}
+function savePack(){try{localStorage.setItem('pv-pack',JSON.stringify(PS))}catch(e){}}
+const PTOTAL=PACK.reduce((n,g)=>n+g[1].length,0);
+function pdone(){return Object.values(PS).filter(Boolean).length}
+function progHTML(){const d=pdone();return d===PTOTAL?`<span><b>All packed!</b> Ready to sparkle in Puerto Vallarta.</span>`:`<span><b>${d}</b> of ${PTOTAL} packed</span>`}
+function vPack(){return `<div class="card"><div class="prog" id="prog">${progHTML()}<button class="btn ghost" data-reset="1" style="padding:6px 12px;font-size:13px">Clear ticks</button></div><div class="bar"><i id="barfill" style="width:${pdone()/PTOTAL*100}%"></i></div><p class="note" style="margin:8px 0 0">Your ticks are saved on this phone only.</p></div>`+
+  PACK.map((g,gi)=>`<div class="card"><h2>${esc(g[0])}</h2>${g[1].map((it,ii)=>{const k=gi+'-'+ii;return `<label class="pk"><input type="checkbox" data-pk="${k}" ${PS[k]?'checked':''}><span>${esc(it)}</span></label>`}).join('')}</div>`).join('')}
 function vSurvey(){return `<div class="card"><h2>Tell us how it went</h2><p class="muted" style="margin:0 0 12px">Your feedback helps shape the next retreat. The survey opens in a new tab.</p><a class="btn" href="${SURVEY}" target="_blank" rel="noopener">Open the survey</a></div>`}
-const TABS=[['schedule','Schedule',vSchedule],['info','Info',vInfo],['ask','Requests',vAsk],['survey','Survey',vSurvey]];
+const TABS=[['schedule','Schedule',vSchedule],['travel','Travel',vTravel],['pack','Packing',vPack],['info','Info & Requests',vInfo],['survey','Survey',vSurvey]];
 function render(){$('#tabs').innerHTML=TABS.map(t=>`<button data-tab="${t[0]}" class="${tab===t[0]?'on':''}">${t[1]}</button>`).join('');$('#main').innerHTML=TABS.find(t=>t[0]===tab)[2]()}
 document.addEventListener('click',async e=>{
   const b=e.target.closest('[data-tab],[data-day],[data-copy]');if(!b)return;
@@ -148,6 +209,15 @@ document.addEventListener('click',async e=>{
   else if(b.dataset.day!=null){day=+b.dataset.day;render()}
   else{try{await navigator.clipboard.writeText(EMAIL);toast('Email address copied')}catch(x){const r=document.createRange();r.selectNodeContents($('#mail'));const s=getSelection();s.removeAllRanges();s.addRange(r);toast('Select and copy the address')}}
 });
+document.addEventListener('change',e=>{const c=e.target.closest('[data-pk]');if(!c)return;PS[c.dataset.pk]=c.checked;savePack();if(c.checked){const r=c.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2,6);if(pdone()===PTOTAL)burst(innerWidth/2,innerHeight/2,16)}const p=$('#prog');if(p){p.firstElementChild.outerHTML=progHTML()}const f=$('#barfill');if(f)f.style.width=(pdone()/PTOTAL*100)+'%'});
+document.addEventListener('click',e=>{if(e.target.closest('[data-reset]')){PS={};savePack();render()}});
+const RM=matchMedia('(prefers-reduced-motion: reduce)');
+function burst(x,y,n){if(RM.matches||!document.body.animate)return;n=n||7;
+  for(let i=0;i<n;i++){const e=document.createElement('i');e.className='spk';e.style.left=x+'px';e.style.top=y+'px';
+    const z=8+Math.random()*10;e.style.width=e.style.height=z+'px';e.style.background=i%2?'var(--gold)':'var(--accent)';document.body.appendChild(e);
+    const a=Math.PI*2*i/n+Math.random()*.6,d=28+Math.random()*34;
+    e.animate([{transform:'translate(-50%,-50%) scale(.2)',opacity:1},{transform:`translate(calc(-50% + ${Math.cos(a)*d}px),calc(-50% + ${Math.sin(a)*d}px)) scale(1) rotate(90deg)`,opacity:0}],{duration:650+Math.random()*250,easing:'ease-out'}).onfinish=()=>e.remove()}}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-tab],[data-day],.btn,.chip');if(!b)return;const r=b.getBoundingClientRect();burst(e.clientX||r.left+r.width/2,e.clientY||r.top+r.height/2)});
 render();
 </script>
 
