@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Puerto Vallarta retreat guide</title>
+<meta name="claude:search" content="A guest guide for the Puerto Vallarta Pilates Retreat, May 13 to 16, 2027. Shows the day-by-day schedule from Thursday to Sunday, what is included, what to pack for the Friday excursion, how to send requests, and a link to the feedback survey. No login. Tropical look with hibiscus pink and leaf green.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: phone-width column, green header band with hibiscus, tab bar at the bottom. No login, all content is in the page. */
+:root{
+  --bg:#FBF6EE; --surface:#FFFDF9; --fg:#24392B; --muted:#6A7566; --line:#E6DCCB;
+  --brand:#2F5D3A; --brand-ink:#FFFFFF; --accent:#D6457F; --accent-soft:#FCE6EE; --accent-ink:#5E1634;
+  --band:#2F5D3A; --band-ink:#FBF6EE; --gold:#C9A24A; --chip:#EDF0E2;
+  --f-display:'Playfair Display',Georgia,serif; --f-script:'Dancing Script',cursive; --f-body:'DM Sans',system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#14201A; --surface:#1B2B22; --fg:#F0EADF; --muted:#A4B09C; --line:#2E4237;
+  --brand:#8DBF7A; --brand-ink:#11200F; --accent:#F07AA8; --accent-soft:#3D1C2B; --accent-ink:#FBD3E2;
+  --band:#1F3A2B; --band-ink:#FBF6EE; --gold:#D9B866; --chip:#243629; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#14201A; --surface:#1B2B22; --fg:#F0EADF; --muted:#A4B09C; --line:#2E4237;
+  --brand:#8DBF7A; --brand-ink:#11200F; --accent:#F07AA8; --accent-soft:#3D1C2B; --accent-ink:#FBD3E2;
+  --band:#1F3A2B; --band-ink:#FBF6EE; --gold:#D9B866; --chip:#243629; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:15px;line-height:1.45;padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+.wrap{max-width:520px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-display);margin:0;font-weight:600;text-wrap:balance}
+.band{background:var(--band);color:var(--band-ink);border-bottom:3px solid var(--gold);margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 22px);padding-bottom:22px;position:relative;overflow:hidden}
+.band .wrap{position:relative}
+.band small{letter-spacing:.08em;text-transform:uppercase;font-size:11px;opacity:.8}
+.band h1{font-size:30px;margin-top:4px;font-style:italic;padding-right:56px}
+.band p{margin:4px 0 0;opacity:.9;font-size:14px}
+.script{font-family:var(--f-script);font-size:21px;color:var(--gold);margin-top:2px}
+.band svg{position:absolute;right:-14px;top:-18px;width:130px}
+main{padding-top:16px;display:flex;flex-direction:column;gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px}
+.card h2{font-size:18px;margin-bottom:8px}
+.next{background:var(--accent-soft);border-color:var(--accent);color:var(--accent-ink)}
+.next .lbl{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+.next .big{font-family:var(--f-display);font-style:italic;font-size:22px;margin:2px 0}
+.muted{color:var(--muted)}
+.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px}
+.chip{border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:99px;padding:8px 14px;font:inherit;font-size:14px;white-space:nowrap;cursor:pointer}
+.chip.on{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
+.dayhead{font-family:var(--f-display);font-size:20px;margin:2px 0 0}
+.dayhead small{display:block;font-family:var(--f-script);font-size:20px;color:var(--accent);font-weight:600}
+ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.item{display:grid;grid-template-columns:74px minmax(0,1fr);gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px}
+.when{font-family:var(--f-display);font-weight:600;font-size:15px;font-variant-numeric:tabular-nums}
+.when.soft{font-family:var(--f-body);font-weight:600;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-top:2px}
+.t{font-weight:600}
+.sub{color:var(--muted);font-size:13.5px}
+.pill{display:inline-block;border-radius:99px;font-size:12px;padding:1px 9px;margin-top:6px;font-weight:600;background:var(--accent-soft);color:var(--accent-ink)}
+.checks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.checks li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px;align-items:start}
+.checks li::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--brand);margin-top:6px;margin-left:4px}
+.btn{font:inherit;font-weight:600;background:var(--brand);color:var(--brand-ink);border:0;border-radius:10px;padding:10px 16px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.ghost{background:transparent;color:var(--brand);border:1px solid var(--brand)}
+.mail{font-weight:600;user-select:all;overflow-wrap:anywhere;margin:6px 0 10px}
+button:focus-visible,a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;background:var(--surface);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px);z-index:5}
+nav.tabs .wrap{display:flex;gap:2px;padding-top:6px;padding-bottom:6px}
+nav.tabs button{flex:1;background:none;border:0;color:var(--muted);font:inherit;font-size:12.5px;padding:8px 2px;border-radius:10px;cursor:pointer}
+nav.tabs button.on{color:var(--brand);background:var(--chip);font-weight:700}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(88px + env(safe-area-inset-bottom,0px));background:var(--fg);color:var(--bg);padding:9px 16px;border-radius:99px;font-size:14px;z-index:20;max-width:90vw}
+.note{font-size:13px;color:var(--muted);font-style:italic}
+@media (prefers-reduced-motion:no-preference){.card,.item{animation:in .25s ease-out}@keyframes in{from{opacity:.4;transform:translateY(4px)}}}
+body{margin:0}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Dancing+Script:wght@600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap">
+
+</head>
+<body>
+<header class="band">
+  <svg viewBox="0 0 200 200" aria-hidden="true"><g fill="#7FB05B"><path d="M30 196 C20 130 66 88 122 110 C104 150 80 182 30 196Z"/><path d="M200 168 C172 128 138 126 108 146 C138 178 172 182 200 168Z"/></g><g transform="translate(128 78)"><g fill="#E8559A"><ellipse cx="0" cy="-32" rx="19" ry="32"/><ellipse cx="0" cy="-32" rx="19" ry="32" transform="rotate(72)"/><ellipse cx="0" cy="-32" rx="19" ry="32" transform="rotate(144)"/><ellipse cx="0" cy="-32" rx="19" ry="32" transform="rotate(216)"/><ellipse cx="0" cy="-32" rx="19" ry="32" transform="rotate(288)"/></g><circle r="9" fill="#F7C948"/></g></svg>
+  <div class="wrap">
+    <small>Natalie Nadine Wellness</small>
+    <h1>Puerto Vallarta 2027 Retreat</h1>
+    <p>Puerto Vallarta, Mexico · May 13 to 16, 2027</p>
+    <div class="script">Natalie's Pilates Princess Retreat</div>
+  </div>
+</header>
+<div class="wrap"><main id="main"></main></div>
+<nav class="tabs"><div class="wrap" id="tabs"></div></nav>
+<div id="toast" hidden></div>
+
+<script>
+const EMAIL='NataliesRetreats@gmail.com';
+const SURVEY='https://docs.google.com/forms/d/e/1FAIpQLSeJg7smf9EKfbl81bDXw_3Qy6j0ixHTPJMZMo3-o4Xzxi_mdA/viewform';
+const START=new Date(2027,4,13);
+/* Times appear only where Natalie has set one. Other items show the part of the day. */
+const DAYS=[
+ {name:'Thursday',date:'May 13',theme:'Welcome and connect',items:[
+  ['Afternoon','Check-in and room assignments'],
+  ['Afternoon','Sip & Stretch','Gentle travel recovery stretch with wine'],
+  ['Afternoon','Pilates Princess scavenger hunt'],
+  ['Evening','Welcome dinner at the villa'],
+  ['Evening','Journaling and intention setting']]},
+ {name:'Friday',date:'May 14',theme:'Butterflies and wellness',items:[
+  ['8:00 AM','Morning Pilates'],
+  ['Morning','Breakfast at the villa'],
+  ['10:00 AM','Depart for the butterfly sanctuary','Butterfly sanctuary visit, tequila tasting and beach time'],
+  ['2:00 PM','Return to the villa'],
+  ['Afternoon','Free time','Optional Reiki sessions available as add-ons'],
+  ['Evening','Floating meditation'],
+  ['Evening','Dinner at the villa']]},
+ {name:'Saturday',date:'May 15',theme:'Aqua Pilates and Puerto Vallarta',items:[
+  ['9:00 AM','Aqua Pilates in the pool'],
+  ['Morning','Breakfast at the villa'],
+  ['Morning','Relaxed morning and lunch at the villa'],
+  ['Afternoon','Shopping and exploring downtown Puerto Vallarta'],
+  ['Afternoon','Beach time'],
+  ['Evening','Final celebration dinner']]},
+ {name:'Sunday',date:'May 16',theme:'Farewell and brunch',items:[
+  ['Morning','Final morning Pilates'],
+  ['Morning','Farewell brunch at the villa'],
+  ['Late morning','Pack up and check out'],
+  ['Midday','Departures and airport transportation']]}];
+const INCLUDED=['Villa accommodations','1 included group excursion','Daily retreat activities and wellness classes','Light breakfast bites','Most meals (only 2 meals are not included)','Transportation from the Puerto Vallarta airport to the villa and back'];
+const BRING=['Swimsuit (wear under clothes if convenient)','Towel','Sunscreen','Sunglasses and hat','Comfortable walking shoes','Beach sandals','Some spending money for extras'];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let tab='schedule',day=0;
+try{const n=new Date(),i=Math.round((new Date(n.getFullYear(),n.getMonth(),n.getDate())-START)/864e5);if(i>=0&&i<DAYS.length)day=i;window._idx=i}catch(e){}
+function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(()=>t.hidden=true,2400)}
+function countdown(){const i=window._idx;if(i==null)return '';
+  if(i<0)return `<div class="card next"><div class="lbl">Countdown</div><div class="big">${-i} day${i===-1?'':'s'} to go</div><div>See you Thursday, May 13.</div></div>`;
+  if(i>=DAYS.length)return `<div class="card next"><div class="lbl">Thank you</div><div class="big">What a retreat</div><div>We would love your feedback in the Survey tab.</div></div>`;
+  return `<div class="card next"><div class="lbl">Today</div><div class="big">${esc(DAYS[i].name)}: ${esc(DAYS[i].theme)}</div></div>`}
+function vSchedule(){
+  const d=DAYS[day];
+  return countdown()+`<div class="days">${DAYS.map((x,i)=>`<button class="chip ${i===day?'on':''}" data-day="${i}">${x.name.slice(0,3)} ${x.date.split(' ')[1]}</button>`).join('')}</div>
+  <div><div class="dayhead">${esc(d.name)}, ${esc(d.date)}<small>${esc(d.theme)}</small></div></div>
+  <ul class="list">${d.items.map(it=>`<li class="item"><div class="when ${/\d/.test(it[0])?'':'soft'}">${esc(it[0])}</div><div><div class="t">${esc(it[1])}</div>${it[2]?`<div class="sub">${esc(it[2])}</div>`:''}${/Reiki/.test(it[2]||'')?'<span class="pill">Optional add-on</span>':''}</div></li>`).join('')}</ul>
+  <p class="note">Exact times for each activity will be shared as the retreat gets closer. Natalie will let you know if anything changes.</p>`}
+function vInfo(){return `<div class="card"><h2>Your retreat includes</h2><ul class="checks">${INCLUDED.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+  <div class="card"><h2>For Friday's excursion, bring</h2><ul class="checks">${BRING.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+  <div class="card"><h2>Optional add-ons</h2><div>Private Reiki sessions are available at an additional cost. Free time is also yours for the pool, crafts and games.</div></div>`}
+function vAsk(){return `<div class="card"><h2>Need something?</h2><p style="margin:0 0 6px">Email Natalie with any of these before or during the retreat:</p><ul class="checks"><li>Dietary needs or allergies</li><li>Room cleaning, extra towels, sheets or pillows</li><li>Items you could not travel with, like bug spray or sunscreen</li><li>Private Reiki sessions or a time you would prefer for an activity</li></ul>
+  <div class="mail" id="mail">${EMAIL}</div><button class="btn" data-copy="1">Copy email address</button></div>`}
+function vSurvey(){return `<div class="card"><h2>Tell us how it went</h2><p class="muted" style="margin:0 0 12px">Your feedback helps shape the next retreat. The survey opens in a new tab.</p><a class="btn" href="${SURVEY}" target="_blank" rel="noopener">Open the survey</a></div>`}
+const TABS=[['schedule','Schedule',vSchedule],['info','Info',vInfo],['ask','Requests',vAsk],['survey','Survey',vSurvey]];
+function render(){$('#tabs').innerHTML=TABS.map(t=>`<button data-tab="${t[0]}" class="${tab===t[0]?'on':''}">${t[1]}</button>`).join('');$('#main').innerHTML=TABS.find(t=>t[0]===tab)[2]()}
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('[data-tab],[data-day],[data-copy]');if(!b)return;
+  if(b.dataset.tab){tab=b.dataset.tab;render();window.scrollTo(0,0)}
+  else if(b.dataset.day!=null){day=+b.dataset.day;render()}
+  else{try{await navigator.clipboard.writeText(EMAIL);toast('Email address copied')}catch(x){const r=document.createRange();r.selectNodeContents($('#mail'));const s=getSelection();s.removeAllRanges();s.addRange(r);toast('Select and copy the address')}}
+});
+render();
+</script>
+
+</body>
+</html>
